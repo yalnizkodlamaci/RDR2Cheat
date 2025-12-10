@@ -1,0 +1,6 @@
+@RDR2Cheat_HostAddress = http://localhost:5006
+
+GET {{RDR2Cheat_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RDR2Cheat", "RDR2Cheat\RDR2Cheat.csproj", "{5BB4509E-CD6D-48C4-BB8C-D1E8FD99154D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UI", "UI\UI.csproj", "{14C8AE97-966A-41C2-8FB9-9E9DF6E411CD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Infrustructure", "Infrustructure\Infrustructure.csproj", "{99EA65E1-1EEB-4571-B00B-E644CF889A16}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5BB4509E-CD6D-48C4-BB8C-D1E8FD99154D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5BB4509E-CD6D-48C4-BB8C-D1E8FD99154D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5BB4509E-CD6D-48C4-BB8C-D1E8FD99154D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5BB4509E-CD6D-48C4-BB8C-D1E8FD99154D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{14C8AE97-966A-41C2-8FB9-9E9DF6E411CD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{14C8AE97-966A-41C2-8FB9-9E9DF6E411CD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{14C8AE97-966A-41C2-8FB9-9E9DF6E411CD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{14C8AE97-966A-41C2-8FB9-9E9DF6E411CD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{99EA65E1-1EEB-4571-B00B-E644CF889A16}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{99EA65E1-1EEB-4571-B00B-E644CF889A16}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{99EA65E1-1EEB-4571-B00B-E644CF889A16}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{99EA65E1-1EEB-4571-B00B-E644CF889A16}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {62C41ACB-DFF5-46EA-96CA-6695520C4679}
+	EndGlobalSection
+EndGlobal

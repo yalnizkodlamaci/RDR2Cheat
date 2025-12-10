@@ -1,0 +1,14 @@
+## Visual Studio ve C# için Standart Temizlik ##
+
+# Derleme dosyaları (ÇÖP)
+bin/
+obj/
+
+# Visual Studio ayar dosyaları (KİŞİSEL)
+.vs/
+*.user
+*.suo
+
+# Test sonuçları vs.
+TestResults/
+*.log
